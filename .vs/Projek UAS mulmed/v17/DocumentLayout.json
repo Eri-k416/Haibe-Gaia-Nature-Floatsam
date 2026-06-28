@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\AudioManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\AudioManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\GameManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\GameManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\EnemySlimeAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\enemyy\\EnemySlimeAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\enemyy\\BossAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossHomingProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\enemyy\\BossHomingProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\DamagePopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\DamagePopup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Hazard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\Hazard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\SlimeProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\enemyy\\SlimeProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\WindDraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\WindDraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossLaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\enemyy\\BossLaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\enemyy\\BossProjectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemy\\EnemySlimeAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\enemy\\EnemySlimeAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\MovingPlatformPlatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\MovingPlatformPlatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\CollisionRelay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\CollisionRelay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\FragileGround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\FragileGround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\PlayerStatsUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\PlayerStatsUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\ParallaxBackground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Scripts\\ParallaxBackground.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\AudioManager.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\AudioManager.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAYwIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T19:08:30.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DamagePopup.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\DamagePopup.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\DamagePopup.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\DamagePopup.cs",
+              "RelativeToolTip": "Assets\\Scripts\\DamagePopup.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAYwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T20:02:45.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BossAI.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\enemyy\\BossAI.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossAI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\enemyy\\BossAI.cs",
+              "ViewState": "AgIAAPEBAAAAAAAAAAAYwAwCAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:29:59.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EnemySlimeAI.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\EnemySlimeAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\enemyy\\EnemySlimeAI.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\EnemySlimeAI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\enemyy\\EnemySlimeAI.cs",
+              "ViewState": "AgIAAMUBAAAAAAAAAAAYwOABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T13:56:27.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player.cs",
+              "ViewState": "AgIAAEcBAAAAAAAAAAAYwGIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T08:52:02.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Checkpoint.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Checkpoint.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Checkpoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Checkpoint.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwCUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T13:17:32.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\GameManager.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\GameManager.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T10:26:32.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BossHomingProjectile.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossHomingProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\enemyy\\BossHomingProjectile.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossHomingProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\enemyy\\BossHomingProjectile.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAAAJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T21:34:36.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SlimeProjectile.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\SlimeProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\enemyy\\SlimeProjectile.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\SlimeProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\enemyy\\SlimeProjectile.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAYwJUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T13:57:07.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Hazard.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Hazard.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Hazard.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\Hazard.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Hazard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T09:00:46.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WindDraft.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\WindDraft.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\WindDraft.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\WindDraft.cs",
+              "RelativeToolTip": "Assets\\Scripts\\WindDraft.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T13:05:41.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BossLaser.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossLaser.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\enemyy\\BossLaser.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossLaser.cs",
+              "RelativeToolTip": "Assets\\Scripts\\enemyy\\BossLaser.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T18:19:20.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BossProjectile.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\enemyy\\BossProjectile.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemyy\\BossProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\enemyy\\BossProjectile.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAJYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T17:37:43.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EnemySlimeAI.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemy\\EnemySlimeAI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\enemy\\EnemySlimeAI.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\enemy\\EnemySlimeAI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\enemy\\EnemySlimeAI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T13:50:41.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CollisionRelay.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\CollisionRelay.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CollisionRelay.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\CollisionRelay.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CollisionRelay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T14:12:25.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MovingPlatformPlatform.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\MovingPlatformPlatform.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\MovingPlatformPlatform.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\MovingPlatformPlatform.cs",
+              "RelativeToolTip": "Assets\\Scripts\\MovingPlatformPlatform.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T11:41:20.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FragileGround.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\FragileGround.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\FragileGround.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\FragileGround.cs",
+              "RelativeToolTip": "Assets\\Scripts\\FragileGround.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T13:38:55.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PlayerStatsUI.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\PlayerStatsUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerStatsUI.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\PlayerStatsUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerStatsUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T10:46:59.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ParallaxBackground.cs",
+              "DocumentMoniker": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\ParallaxBackground.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\ParallaxBackground.cs",
+              "ToolTip": "D:\\UNITY PROYEK GAME MULMED\\finished\\Projek UAS mulmed\\Assets\\Scripts\\ParallaxBackground.cs",
+              "RelativeToolTip": "Assets\\Scripts\\ParallaxBackground.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T10:23:22.797Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
